@@ -1,5 +1,5 @@
 # Max Hit Calculator Plugin
-
+55
 ### Features:
 1. Calculates max hit for melee, ranged, and magic weapons.
    - Automatically grabs your currently auto-casted spell, no need for input anywhere.
